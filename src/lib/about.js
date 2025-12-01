@@ -1,23 +1,21 @@
 const aboutTabs = {
   siapa: {
     title: "Kami hadir sejak tahun 2024",
-    content: "Inspirdaya adalah agensi kreatif yang berfokus pada solusi digital dan branding yang berdampak. Kami membantu brand, bisnis, dan komunitas untuk tumbuh dengan ide-ide kreatif, desain yang kuat, dan strategi komunikasi yang relevan. Dengan semangat kolaborasi dan inovasi, kami hadir bukan hanya untuk membuat konten menarik, tapi juga menciptakan pengalaman yang menginspirasi",
-    button: "Tim InspiraDaya"
+    content: "Pixelune adalah studio kreatif dan digital yang menyediakan layanan desain, pembuatan website, serta edukasi teknologi bagi pelajar dan pemula. Kami berkomitmen untuk membantu individu dan bisnis mengembangkan potensi digital mereka melalui solusi kreatif dan inovatif. Pixelune hadir untuk memperkuat kehadiran digital serta mengembangkan kreativitas di era teknologi.",
   },
   visi: {
     title: "Visi Kami",
-    content: "Menjadi agensi kreatif terkemuka yang menginspirasi dan mengubah ide menjadi karya luar biasa.",
-    button: "Pelajari Visi Kami"
+    content: "Membangun generasi kreatif dan bisnis digital yang berdaya saing melalui layanan desain modern dan edukasi teknologi yang mudah diakses..",
   },
   misi: {
     title: "Misi Kami",
     content: [
-        "Menghidupkan kreativitas untuk membangun brand yang kuat.",
-        "Membantu klien berkembang dengan solusi kreatif yang relevan dan efektif.",
-        "Memberikan hasil yang tidak hanya memukau, tetapi juga bermakna.",
-        "Mendorong inovasi dan kreativitas dalam tim untuk menghasilkan karya yang bernilai tinggi dan berdampak."
-    ],
-    button: "Lihat Misi Kami"
+        "Menyediakan layanan desain dan web development yang profesional, cepat, dan responsif.",
+        "Memberikan kelas coding & desain yang edukatif, menyenangkan, dan mudah dipahami pemula.",
+        "Mendukung UMKM dan startup membangun identitas digital yang kuat.",
+        "Menjalin hubungan jangka panjang melalui komunikasi transparan dan layanan purna jual.",
+        "Berkolaborasi dengan komunitas IT, freelancer, dan sekolah untuk memperluas dampak edukasi digital."
+    ]
   }
 };
 

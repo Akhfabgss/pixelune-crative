@@ -1,4 +1,4 @@
-import { useState } from 'react'
+
 import './components/Hero.jsx';
 import Hero from './components/Hero.jsx';
 import Ourpartner from './components/Ourpartner.jsx';
@@ -9,19 +9,18 @@ import Reason from './components/Reason.jsx';
 import OurTeam from './components/OurTeam.jsx';
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-      <Hero />
-      <Ourpartner />
-      <About />
-      <Service />
+      <Hero id="home" />
+      <Ourpartner id="partner" />
+      <About id="about" />
+      <Service id="service" />
       <div className="-mx-5 md:-mx-20">
-        <Subscribe/>
+        <Subscribe />
       </div>
-      <Reason />
-      <OurTeam />
+      <Reason id="reason" />
+
 
     </>
   )

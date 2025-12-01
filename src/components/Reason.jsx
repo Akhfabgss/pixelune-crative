@@ -1,9 +1,9 @@
 import React from 'react'
 import reasons from '../lib/reason.js'
 
-const Reason = () => {
+const Reason = ({ id }) => {
   return (
-    <section id="Reason">
+    <section id={id}>
       <div className='w-full text-center items-center mt-20'>
         <h3 className='text-md font-normal text-[#00359C]'>- Why choose us -</h3>
         <h2 className='text-xl md:text-3xl font-bold mt-3 mx-auto'>Reasons to Choose Us</h2>
