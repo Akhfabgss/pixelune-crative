@@ -40,7 +40,7 @@ const Navbar = () => {
             <a
               href={`#${item.id}`}
               onClick={(e) => handleScroll(e, item.id)}
-              className="md:text-sm lg:text-lg font-medium block hover:text-[#00359C] cursor-pointer"
+              className="md:text-sm lg:text-lg font-medium block hover:text-[#16182f] cursor-pointer"
             >
               {item.name}
             </a>
@@ -52,7 +52,7 @@ const Navbar = () => {
       <div className={`hidden md:block`}>
         <a
           href="tel:08123456789"
-          className="inline-flex items-center px-4 py-2 border border-[#00359C] rounded-full text-[#00359C] hover:bg-[#00359C] hover:text-white transition"
+          className="inline-flex items-center px-4 py-2 border border-[#16182f] rounded-full text-[#16182f] hover:bg-[#16182f] hover:text-white transition"
         >
           <i className="ri-phone-line mr-2"></i>
           Call Us

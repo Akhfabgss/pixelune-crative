@@ -5,7 +5,7 @@ const Ourpartner = ({ id }) => {
     return (
         <section id={id}>
             <div id={id} className="w-full mx-auto text-center items-center mt-10 mb-10">
-                <h3 className='text-md font-normal text-[#00359C]'>Our Partners</h3>
+                <h3 className='text-md font-normal text-[#16182f]'>Our Partners</h3>
                 <h2 className='text-xl md:text-3xl font-bold mt-3 '>We work with the best partner</h2>
 
                 <div className='items-center justify-center gap-8 grid grid-cols-1 md:grid-cols-3 mt-10 md:mx-20'>

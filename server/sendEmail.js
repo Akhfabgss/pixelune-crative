@@ -32,7 +32,7 @@ app.post('/api/send-pdf', async (req, res) => {
     subject: 'Terima kasih telah subscribe!',
     html: `
       <div style="font-family: Arial, sans-serif; padding: 20px; color: #333;">
-        <h2 style="color: #00359C;">Halo!</h2>
+        <h2 style="color: #16182f;">Halo!</h2>
         <p>Terima kasih telah subscribe ke <strong>Inspira Daya</strong> 🎉</p>
         <p>Berikut kami kirimkan file pricelist dalam bentuk PDF:</p>
         <br>

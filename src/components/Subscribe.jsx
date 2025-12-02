@@ -33,7 +33,7 @@ const Subscribe = () => {
 
     return (
         <section id='Subscribe' className="w-full mx-auto items-center mt-10 mb-10">
-            <div className="flex justify-center bg-[#00359C] py-12">
+            <div className="flex justify-center bg-[#16182f] py-12">
                 <div className="max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-8 md:mx-20 my-auto">
 
                     {/* Kiri - Konten Teks */}
@@ -56,7 +56,7 @@ const Subscribe = () => {
                                 />
                                 <button
                                     type="submit"
-                                    className="bg-white hover:bg-gray-200 text-[#00359C] text-sm md:text-md font-semibold px-4 md:px-6 flex items-center"
+                                    className="bg-white hover:bg-gray-200 text-[#16182f] text-sm md:text-md font-semibold px-4 md:px-6 flex items-center"
                                     disabled={loading}>
                                     {loading ? 'Sending...' : 'Subscribe'} <i className="ri-arrow-right-s-line"></i>
                                 </button>
@@ -67,7 +67,7 @@ const Subscribe = () => {
                     {/* Kanan - Ilustrasi/Gambar */}
                     <div className="flex justify-center md:justify-end">
                         <img
-                            src="/assets/sendEmail-image.png"
+                            src="/assets/sub.png"
                             alt="Subscribe visual"
                             className="w-full md:w-full"
                         />

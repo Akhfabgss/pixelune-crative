@@ -6,7 +6,7 @@ const About = ({ id }) => {
 
   const tabClasses = (tab) =>
     `px-4 py-2 rounded font-semibold transition-all duration-200 ${activeTab === tab
-      ? 'bg-[#00359C] text-white'
+      ? 'bg-[#16182f] text-white'
       : 'bg-gray-100 text-black hover:bg-blue-500'
     }`;
 
@@ -15,12 +15,17 @@ const About = ({ id }) => {
     <section id={id} className="w-full flex flex-col md:flex-row justify-center items-center py-10 gap-10">
       {/* Left Image */}
       <div className="w-full md:w-1/2">
-        <img src={aboutImage[0]} alt="About Us" className="w-full h-auto rounded-2xl" />
+        <img
+            src='/assets/about.png'
+            alt="Hero Image"
+            className="w-[550px] md:ml-auto animate__animated animate__fadeInUp animate__delay-4s"
+            loading="lazy"
+          />
       </div>
 
       {/* Right Content */}
       <div className="w-full md:w-1/2 rounded-lg">
-        <h3 className='text-md font-normal text-[#00359C]'>Tentang Kami</h3>
+        <h3 className='text-md font-normal text-[#16182f]'>Tentang Kami</h3>
 
         <h2 className="text-xl md:text-3xl font-bold mb-4">
           {aboutTabs[activeTab].title}
@@ -51,7 +56,7 @@ const About = ({ id }) => {
         )}
 
         {/* CTA Button */}
-        {/* <button className="bg-[#00359C] text-white font-bold px-4 py-3 rounded hover:bg-[#00355C] transition">
+        {/* <button className="bg-[#16182f] text-white font-bold px-4 py-3 rounded hover:bg-[#00355C] transition">
           {aboutTabs[activeTab].button}
         </button> */}
       </div>

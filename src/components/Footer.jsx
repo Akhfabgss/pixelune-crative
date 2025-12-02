@@ -27,7 +27,7 @@ const Footer = () => {
           className="relative bg-cover bg-center text-white py-10 rounded-4xl my-10 overflow-hidden"
           style={{ backgroundImage: `url(${topBg})` }}
         >
-          <div className="absolute inset-0 bg-[#00359C] opacity-80 z-0"></div>
+          <div className="absolute inset-0 bg-[#16182f] opacity-80 z-0"></div>
 
           <div className="relative z-10 max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-y-8 md:gap-x-16 items-start ">
             <div className='flex items-start gap-3 px-4'>
